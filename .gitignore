@@ -1,0 +1,11 @@
+TEMP/
+experiments/
+papers/
+chaos/
+.venv/
+venv/
+
+__pycache__/
+
+*.code-workspace
+*.zip
